@@ -66,6 +66,8 @@ class MobileAppPageTests(TestCase):
         self.assertIn("О приложении", body)
         self.assertIn('id="about"', body)
         self.assertIn('id="install"', body)
+        self.assertIn('id="install-conflict-note"', body)
+        self.assertIn("Не устанавливайте приложение сначала с сайта", body)
         self.assertIn('id="db-update"', body)
         self.assertIn("1.1.1", body)
         self.assertIn("Актуальная версия", body)
